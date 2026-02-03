@@ -1,0 +1,20 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly.
+
+config_version=5
+
+[application]
+config/name="Stickman Fight: Shadow Warrior"
+run/main_scene="res://scenes/Main.tscn"
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/window_width=960
+window/size/window_height=540
+
+[input]
+move_left={"deadzone":0.5,"events":[{"type":"key","keycode":65},{"type":"key","keycode":16777231}]}
+move_right={"deadzone":0.5,"events":[{"type":"key","keycode":68},{"type":"key","keycode":16777233}]}
+jump={"deadzone":0.5,"events":[{"type":"key","keycode":32},{"type":"key","keycode":16777232}]}
+attack={"deadzone":0.5,"events":[{"type":"key","keycode":74}]}
